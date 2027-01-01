@@ -1,0 +1,6 @@
+*.cap
+*.csv
+__pycache__/
+*.pyc
+.env
+wordlist.txt
